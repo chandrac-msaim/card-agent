@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+*.db
+*.db-*
+*.zip
+
+# Virtual environments
+.env
+!.env.example
+.venv/
+.pytest_cache/
+policy_index/
